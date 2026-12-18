@@ -1,3 +1,35 @@
+# Mapas históricos em português (pt-BR)
+
+Este repositório é um **fork** de [aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps), de André Ourednik, com uma tradução para o português do Brasil dos nomes de países e regiões dos mapas de **100 a 2010**.
+
+## O que tem aqui
+
+- `geojson/` e `index.json`: os arquivos **originais em inglês**, sem alteração. O `index.json` aponta só para eles, como no projeto original, para não quebrar quem usa o índice.
+- `geojson-ptbr/`: a **tradução**, com um arquivo por ano, no formato `world_ANO_ptbr.geojson` (por exemplo, `geojson-ptbr/world_1492_ptbr.geojson`). As geometrias e os campos são os mesmos do original; só os textos foram traduzidos.
+
+## Como usar a tradução
+
+Carregue o arquivo em português diretamente pelo caminho da pasta `geojson-ptbr/`. Não troque os nomes dentro do `index.json`: ele é lido por outros apps e precisa continuar apontando para `geojson/`.
+
+## Avisos
+
+- A tradução dos rótulos **ainda não passou por revisão histórica detalhada**. Confira com outras fontes antes de usar em trabalho acadêmico.
+- Os mapas antigos são aproximações; leia a seção *Conceptual limitations and disputed territories* abaixo.
+
+## Relação com o projeto original
+
+- A tradução foi enviada ao projeto original (pull request #78). Depois, numa reorganização de pastas, o autor tirou a pasta `geojson-ptbr/` de lá.
+- Por isso este fork **não deve ser sincronizado** com o original pelo botão *Sync fork*: a sincronização apagaria a pasta da tradução. Novidades do original devem ser trazidas com cuidado, mantendo `geojson-ptbr/`.
+- O ramo `backup-antes-da-correcao` guarda o estado anterior à correção do `index.json` (dezembro de 2026). O ramo `main` é uma primeira tentativa antiga, sem ligação com o `master`.
+
+## Créditos e licença
+
+Dados originais: André Ourednik e colaboradores do [historical-basemaps](https://github.com/aourednik/historical-basemaps). Tradução: Gabriel Mendes ([@MendesGabrielz](https://github.com/MendesGabrielz)). Tudo continua sob a licença **GNU GPL v3.0** (arquivo `LICENSE`), a mesma do original.
+
+---
+
+*Abaixo, o README original do projeto, em inglês.*
+
 # Historical boundaries of world countries and cultural regions
 
 ![world 1880 DRAFT ROUGH](img/historicalmaps-leaflet.png)
